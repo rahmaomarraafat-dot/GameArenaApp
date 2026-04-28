@@ -1,0 +1,533 @@
+:root {
+  --lemon: #cbfe1c;
+  --lemon-dark: #a4ce1a;
+  --lemon-light: #c9ff00;
+  --lemon-opacity: #c9fe1c3c;
+  --bg-black: #000;
+  --bg-dark: #0d0f12;
+  --bg-dark-blue: #0f141f;
+  --bg-blue: #1e2939;
+  --bg-card: #1b1d22;
+  --bg-inner: #364153;
+  --bg-gray: #1a1a1a;
+  --text-light: #fff;
+  --text-mid: #aaa;
+  --text-fade: #ffffff8c;
+  --text-soft: #ffffff4b;
+  --border-light: rgba(255, 255, 255, 0.1);
+  --border-gray: #aaaaaa3d;
+  --overlay-dark: rgba(0, 0, 0, 0.7);
+  --spacing: 1rem;
+}
+
+/* ================== Global ================== */
+h1,
+h2,
+h3,
+h5,
+h4,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+}
+
+a,
+li,
+ul {
+  list-style-type: none;
+  text-decoration: none;
+}
+
+body::selection {
+  background-color: var(--lemon);
+  color: var(--bg-black);
+}
+
+.shadow {
+  text-shadow: var(--text-light) 2px 2px;
+}
+
+body {
+  font-family: "Chakra Petch", sans-serif;
+}
+
+/* ================== Navbar ================== */
+.nav-link.active {
+  color: var(--lemon);
+}
+
+.nav-link.active:hover {
+  color: var(--lemon-dark);
+}
+
+.icon i {
+  color: var(--text-light);
+}
+
+.icon i:hover {
+  color: var(--lemon);
+}
+
+.icon button:hover {
+  background-color: var(--lemon-dark);
+  color: var(--bg-black);
+}
+
+.text-lemon {
+  color: var(--lemon);
+}
+
+.btn-lemon {
+  background-color: var(--lemon);
+  color: var(--bg-black);
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 6px 20px;
+  transition: all 0.3s ease;
+}
+
+.btn-lemon:hover {
+  background-color: var(--lemon-dark);
+  transform: scale(1.05);
+}
+
+.navbar {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.navbar .nav-link {
+  color: var(--text-mid);
+  font-weight: 500;
+  margin: 0 8px;
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--lemon);
+}
+
+.fa-bell,
+.fa-message {
+  color: var(--text-light);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.fa-bell:hover,
+.fa-message:hover {
+  color: var(--lemon);
+}
+
+/* ================== Hero ================== */
+.hero-section {
+  min-height: 100vh;
+  background-image: url(../images/hero-bg.jpg);
+  background-size: cover;
+  background-position: center center;
+  position: relative;
+}
+
+.layar-hero {
+  background-color: var(--overlay-dark);
+  position: absolute;
+  top: 50px;
+  inset: 0;
+}
+
+.btn-outline-lemon {
+  border: 2px solid var(--lemon);
+  color: var(--lemon);
+  transition: 0.3s;
+}
+
+.btn-outline-lemon:hover,
+.btn-lemon:hover {
+  background-color: var(--lemon);
+  color: var(--bg-black);
+}
+.btn-lemon:hover {
+  background-color: var(--lemon-dark);
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #40e36e, var(--lemon));
+  backdrop-filter: blur(8px);
+}
+
+.active-card {
+  bottom: -25px;
+  left: 0%;
+  transform: translateX(-50%);
+}
+
+@media (max-width: 767px) {
+  .active-card {
+    position: static;
+    margin-top: 20px;
+    transform: none;
+  }
+}
+
+/* ================== Section Titles ================== */
+.OUR-GAMES {
+  color: var(--text-light);
+}
+
+.section-title {
+  position: relative;
+  display: inline-block;
+  color: var(--lemon);
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+
+.section-title::before,
+.section-title::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--lemon), transparent);
+  transform: translateY(-50%);
+  opacity: 0.8;
+}
+
+.section-title::before {
+  left: -70px;
+}
+
+/* ================== Game Cards ================== */
+.game-card img {
+  transition: all 0.5s ease;
+}
+
+.btn-dark {
+  background-color: #00000095;
+}
+
+.btn-dark i {
+  color: var(--lemon);
+}
+
+.game-card .overlay {
+  background: var(--lemon-opacity);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease;
+  border-radius: 12px;
+}
+
+.game-card:hover img {
+  transform: scale(1.1);
+  filter: brightness(0.7);
+}
+
+.game-card:hover .overlay {
+  opacity: 1;
+  transform: translateY(0);
+  border: 2px solid var(--lemon);
+}
+
+/* ================== Icons ================== */
+.icon i {
+  color: var(--text-light);
+}
+
+.spans i {
+  color: var(--text-soft);
+}
+
+.spans i:hover,
+.icon i:hover {
+  color: var(--lemon);
+}
+
+.icon button:hover {
+  background-color: var(--lemon-dark);
+  color: var(--bg-black);
+}
+
+/* ================== Service Cards ================== */
+
+.service-card {
+  overflow: hidden;
+  width: 100%;
+  height: 250px;
+  border: 1px solid var(--border-gray);
+  background-color: var(--bg-gray);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+.service-card::before {
+  content: "";
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  right: -40px;
+  bottom: -40px;
+  border-top: 15px solid transparent;
+  border-bottom: 15px solid var(--lemon);
+  border-left: 15px solid transparent;
+  border-right: 15px solid var(--lemon);
+}
+.service-card::after {
+  content: "";
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  top: -40px;
+  left: -40px;
+  border-top: 15px solid var(--lemon);
+  border-bottom: 15px solid transparent;
+  border-left: 15px solid var(--lemon);
+  border-right: 15px solid transparent;
+}
+.service-card:hover::after {
+  top: 10px;
+  left: 10px;
+}
+.service-card:hover::before {
+  right: 10px;
+  bottom: 10px;
+}
+.imag-card {
+  width: 100%;
+  height: 250px;
+  border: 1px solid var(--border-gray);
+  background-image: url(../images/what-we-do-1.png);
+  background-size: cover;
+  background-position: center center;
+  transition: all 0.3s ease;
+}
+.image-card {
+  width: 100%;
+  height: 250px;
+  border: 1px solid var(--border-gray);
+  background-image: url(../images/what-we-do-2.png);
+  background-size: cover;
+  background-position: center center;
+  transition: all 0.3s ease;
+}
+
+.icon-box i {
+  color: var(--lemon);
+  font-size: 30px;
+}
+
+.service-card:hover {
+  border: 2px solid var(--lemon-dark);
+  transform: translateY(-10px);
+}
+
+.service-card:hover .icon-box {
+  background-color: var(--lemon);
+}
+
+.service-card:hover .icon-box i {
+  color: var(--bg-black);
+}
+.gem:after {
+  content: "";
+  background: linear-gradient(
+    135deg,
+    var(--bg-black),
+    var(--lemon),
+    var(--bg-black)
+  );
+  width: 80%;
+  max-width: 600px;
+  height: 3px;
+  position: absolute;
+  bottom: -40px;
+  left: 25%;
+}
+
+/* ===================our-team ================== */
+
+.stayl-img {
+  background-size: cover;
+  background-position: center center;
+  height: 350px;
+}
+.img-1 {
+  background-image: url(../images/avatar-1.png);
+}
+.img-2 {
+  background-image: url(../images/avatar-2.png);
+}
+.img-3 {
+  background-image: url(../images/avatar-3.png);
+}
+.img-4 {
+  background-image: url(../images/avatar-4.png);
+}
+.img-5 {
+  background-image: url(../images/avatar-5.png);
+}
+.img-6 {
+  background-image: url(../images/avatar-6.png);
+}
+.img-7 {
+  background-image: url(../images/avatar-7.png);
+}
+.img-8 {
+  background-image: url(../images/avatar-8.png);
+}
+.text-rotate {
+  /* transform: rotate(359deg); */
+  writing-mode: vertical-rl;
+}
+.layar-card {
+  backdrop-filter: grayscale() brightness(0.9);
+  transform: translateY(0%);
+  transition: all 0.5s;
+}
+.card:hover .layar-card {
+  transform: translateY(-100%);
+}
+
+/*===========================form========================== */
+/* Section Background */
+.contact-us-section {
+  background: var(--bg-dark-blue);
+}
+
+/* Left info boxes */
+.info-box {
+  background: var(--bg-blue);
+  transition: 0.3s ease;
+  border-radius: 12px;
+}
+
+.info-box:hover {
+  transform: translateX(5px);
+}
+
+/* Community Box */
+.community-box {
+  background: linear-gradient(135deg, #40e36e, var(--lemon));
+  color: var(--bg-black);
+  border-radius: 12px;
+}
+
+/* Form styling */
+.contact-form {
+  background: var(--bg-blue);
+  border-radius: 12px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  background: var(--bg-inner);
+  border: 2px solid var(--border-gray);
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: var(--lemon);
+  box-shadow: none;
+}
+.contact-us-section .icon {
+  color: black;
+  background-color: var(--lemon);
+}
+
+.contact-us-section .icon:hover {
+  color: var(--text-light);
+  background-color: var(--bg-black);
+}
+.box h5 {
+  color: var(--lemon);
+}
+
+.section-subtitle {
+  color: var(--lemon);
+}
+
+/* ================== Footer ================== */
+.text-body-secondary {
+  color: var(--text-fade) !important;
+}
+
+.text-body-secondary:hover {
+  color: var(--lemon) !important;
+}
+
+.link a {
+  color: var(--text-fade) !important;
+}
+
+.link a:hover {
+  color: var(--lemon) !important;
+}
+/* =================================================== */
+.section-separator {
+  height: 50vh;
+  background: radial-gradient(var(--lemon), var(--bg-black), var(--bg-black));
+}
+/* parent container */
+.logo-slider {
+  height: 95px;
+}
+
+/* fade effect */
+.fade-left,
+.fade-right {
+  width: 10px;
+  pointer-events: none;
+}
+.fade-left {
+  background: linear-gradient(to right, #000, transparent);
+}
+.fade-right {
+  background: linear-gradient(to left, #000000, transparent);
+}
+
+/* images */
+.slide-track img {
+  height: 90px;
+  margin: 0 25px;
+  object-fit: contain;
+  border-radius: 10px !important ;
+}
+
+/* Main slider animation */
+.slide-track {
+  display: flex;
+  animation: scroll-left 5s linear infinite;
+  white-space: nowrap;
+}
+
+/* Second slider animation: reverse direction */
+.logo-slider:nth-of-type(2) .slide-track {
+  animation: scroll-right 5s linear infinite;
+}
+
+/* LEFT direction */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* RIGHT direction */
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
